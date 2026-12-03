@@ -3,93 +3,39 @@
   "ofertas": [
     {
       "loja": "amazon",
-      "nome": "O Pequeno Príncipe - Edição de Luxo Almofadada",
-      "de": 59.9,
-      "por": 13.57,
+      "nome": "Mimo Style Grade de Resfriamento de Bolos em Inox 41cm",
+      "de": 51.58,
+      "por": 19.5,
       "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/61PKz65JBYL._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/6584956245?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
+      "img": "https://m.media-amazon.com/images/I/61Z4-LfyKjL._AC_SL300_.jpg",
+      "url": "https://www.amazon.com.br/dp/B08T6Q3KF4?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
     },
     {
       "loja": "amazon",
-      "nome": "A Arte da Guerra - Sun Tzu",
-      "de": 59.9,
-      "por": 13.94,
+      "nome": "Deusa de Sangue - Livro 1",
+      "de": 40.9,
+      "por": 18.24,
       "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/71Xw-t2GVxL._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/6584956237?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
+      "img": "https://m.media-amazon.com/images/I/A1UjzYRpw6L._AC_SL300_.jpg",
+      "url": "https://www.amazon.com.br/dp/8542223195?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
     },
     {
       "loja": "amazon",
-      "nome": "Confissões de Santo Agostinho - Edição de Luxo Almofadada",
-      "de": 89.9,
-      "por": 24.45,
+      "nome": "Insider Tech Camiseta T-shirt Gola V Feminina",
+      "de": 165.0,
+      "por": 79.9,
       "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/91mYAMQ785L._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/6584956393?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
+      "img": "https://m.media-amazon.com/images/I/51SRTs5EG2L._AC_SL300_.jpg",
+      "url": "https://www.amazon.com.br/dp/B0BHKKKLLW?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
     },
     {
       "loja": "amazon",
-      "nome": "365 Hábitos Simples e Poderosos",
-      "de": 49.9,
-      "por": 14.1,
+      "nome": "Ou Kit Organizador e Secador de Saladas 5,5L Clear Fresh",
+      "de": 124.9,
+      "por": 61.74,
       "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/61Y8xRfnMbL._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/6560950700?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
-    },
-    {
-      "loja": "amazon",
-      "nome": "Flash Limp Mop Giratório Fit com Balde 8L MOP5010 Cinza",
-      "de": 139.88,
-      "por": 39.59,
-      "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/71z-3rqPaUL._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/B07NQ9PFKN?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
-    },
-    {
-      "loja": "amazon",
-      "nome": "Em Busca de Nós Mesmos",
-      "de": 51.9,
-      "por": 18.35,
-      "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/61O9hhAsqWL._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/8568014453?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
-    },
-    {
-      "loja": "amazon",
-      "nome": "Espremedor Amassador de Alho em Aço Inox e ABS",
-      "de": 19.53,
-      "por": 7.2,
-      "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/6180WtYrsjL._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/B081LJXMQN?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
-    },
-    {
-      "loja": "amazon",
-      "nome": "Tábua Mágica para Descongelar Carnes e Alimentos",
-      "de": 69.99,
-      "por": 27.85,
-      "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/71qQCxmhodL._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/B082BG2RYW?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
-    },
-    {
-      "loja": "amazon",
-      "nome": "Papa Bolinhas Portátil Flash Limp CST0146 Verde Água",
-      "de": 44.98,
-      "por": 22.0,
-      "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/51vLknYsCSL._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/B07NQ8DTKQ?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
-    },
-    {
-      "loja": "amazon",
-      "nome": "Espátula para Confeitar Mimo Style Aço Inox 15x12cm com Régua",
-      "de": 19.84,
-      "por": 9.89,
-      "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/41d9XmmaU8L._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/B076JLCYFR?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
+      "img": "https://m.media-amazon.com/images/I/61t3ULjCDkL._AC_SL300_.jpg",
+      "url": "https://www.amazon.com.br/dp/B0DJ3KT5WN?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
     },
     {
       "loja": "amazon",
@@ -102,39 +48,120 @@
     },
     {
       "loja": "amazon",
-      "nome": "Cartas do Papai Noel",
-      "de": 94.9,
-      "por": 63.6,
+      "nome": "Hering Regata Feminina Slim em Ribana Canelada",
+      "de": 69.99,
+      "por": 34.9,
       "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/81VLph3AxFL._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/8595085676?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
+      "img": "https://m.media-amazon.com/images/I/81FnQpQ+y1L._AC_SL300_.jpg",
+      "url": "https://www.amazon.com.br/dp/B07XS54GNF?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
     },
     {
       "loja": "amazon",
-      "nome": "Bauducco Chocottone Papai Noel Edição Especial em Lata",
-      "de": 84.99,
-      "por": 65.45,
+      "nome": "Mimo Style Espátula para Confeitar em Inox com Régua 15cm",
+      "de": 19.84,
+      "por": 9.89,
       "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/51MoBVt2dVL._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/B0HP253DCY?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
+      "img": "https://m.media-amazon.com/images/I/41d9XmmaU8L._AC_SL300_.jpg",
+      "url": "https://www.amazon.com.br/dp/B076JLCYFR?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
     },
     {
       "loja": "amazon",
-      "nome": "Copo Térmico 1,18L Aço Inox com Canudo, Tampa e Alça - Vermelho",
-      "de": 54.99,
-      "por": 45.59,
+      "nome": "A Pequena Loja de Venenos - Sucesso do TikTok",
+      "de": 64.9,
+      "por": 33.31,
       "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/51er+I+tj+L._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/B0G3PMDJ4X?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
+      "img": "https://m.media-amazon.com/images/I/91EGWa-kYRL._AC_SL300_.jpg",
+      "url": "https://www.amazon.com.br/dp/655511374X?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
     },
     {
       "loja": "amazon",
-      "nome": "Estrela com Luz LED para Topo de Árvore de Natal 25x30cm",
-      "de": 59.0,
-      "por": 49.0,
+      "nome": "Hering Camiseta Feminina Slim World Gola U",
+      "de": 69.99,
+      "por": 35.39,
       "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/71VHY8PmnML._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/B0F8NHQD3C?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
+      "img": "https://m.media-amazon.com/images/I/81EFARyEmyL._AC_SL300_.jpg",
+      "url": "https://www.amazon.com.br/dp/B097S4XHBX?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
+    },
+    {
+      "loja": "amazon",
+      "nome": "O Fabricante de Lágrimas - Romance que Inspirou o Filme",
+      "de": 84.9,
+      "por": 45.3,
+      "cupom": "",
+      "img": "https://m.media-amazon.com/images/I/81Vw5NiVLyL._AC_SL300_.jpg",
+      "url": "https://www.amazon.com.br/dp/6560050343?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
+    },
+    {
+      "loja": "amazon",
+      "nome": "A Mandíbula de Caim - Edição com Páginas Destacáveis",
+      "de": 59.9,
+      "por": 31.59,
+      "cupom": "",
+      "img": "https://m.media-amazon.com/images/I/81T6Suzjj8L._AC_SL300_.jpg",
+      "url": "https://www.amazon.com.br/dp/6555604425?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
+    },
+    {
+      "loja": "amazon",
+      "nome": "Electrolux Conjunto de Bowls Tigelas de Inox com Tampa",
+      "de": 159.9,
+      "por": 89.9,
+      "cupom": "",
+      "img": "https://m.media-amazon.com/images/I/51hUmO15FhL._AC_SL300_.jpg",
+      "url": "https://www.amazon.com.br/dp/B0C2ZNDWK6?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
+    },
+    {
+      "loja": "amazon",
+      "nome": "Multi Kit Teclado e Mouse sem Fio Recarregável TC250",
+      "de": 219.9,
+      "por": 134.0,
+      "cupom": "",
+      "img": "https://m.media-amazon.com/images/I/51h0Ty5aA4L._AC_SL300_.jpg",
+      "url": "https://www.amazon.com.br/dp/B08KQDKZ75?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
+    },
+    {
+      "loja": "amazon",
+      "nome": "Puma Top Feminino Nadador em Algodão Fitness",
+      "de": 69.99,
+      "por": 42.99,
+      "cupom": "",
+      "img": "https://m.media-amazon.com/images/I/71evvbi4oZL._AC_SL300_.jpg",
+      "url": "https://www.amazon.com.br/dp/B0CKNPSP6T?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
+    },
+    {
+      "loja": "amazon",
+      "nome": "Logitech Combo Teclado e Mouse sem Fio MK250 Bluetooth",
+      "de": 169.9,
+      "por": 122.31,
+      "cupom": "",
+      "img": "https://m.media-amazon.com/images/I/618iLr2V14L._AC_SL300_.jpg",
+      "url": "https://www.amazon.com.br/dp/B0FLFWP47Z?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
+    },
+    {
+      "loja": "amazon",
+      "nome": "Logitech Combo Teclado e Mouse sem Fio MK295 Silencioso",
+      "de": 229.9,
+      "por": 166.45,
+      "cupom": "",
+      "img": "https://m.media-amazon.com/images/I/51I7QjLIp3L._AC_SL300_.jpg",
+      "url": "https://www.amazon.com.br/dp/B08JD18BD3?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
+    },
+    {
+      "loja": "amazon",
+      "nome": "LuvinCo Kit 12 Pendentes de Pelúcia para Árvore de Natal",
+      "de": 78.9,
+      "por": 61.74,
+      "cupom": "",
+      "img": "https://m.media-amazon.com/images/I/61tlKfRvsDL._AC_SL300_.jpg",
+      "url": "https://www.amazon.com.br/dp/B0FH38DCKD?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
+    },
+    {
+      "loja": "amazon",
+      "nome": "Blackview Smartwatch Militar com GPS e Tela 1.91 Polegadas",
+      "de": 509.15,
+      "por": 409.72,
+      "cupom": "",
+      "img": "https://m.media-amazon.com/images/I/710NOvQLGfL._AC_SL300_.jpg",
+      "url": "https://www.amazon.com.br/dp/B0H6WX9DX7?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
     }
   ]
 }
