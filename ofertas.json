@@ -21,12 +21,39 @@
     },
     {
       "loja": "amazon",
+      "nome": "Confissões de Santo Agostinho - Edição de Luxo Almofadada",
+      "de": 89.9,
+      "por": 24.45,
+      "cupom": "",
+      "img": "https://m.media-amazon.com/images/I/91mYAMQ785L._AC_SL300_.jpg",
+      "url": "https://www.amazon.com.br/dp/6584956393?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
+    },
+    {
+      "loja": "amazon",
+      "nome": "365 Hábitos Simples e Poderosos",
+      "de": 49.9,
+      "por": 14.1,
+      "cupom": "",
+      "img": "https://m.media-amazon.com/images/I/61Y8xRfnMbL._AC_SL300_.jpg",
+      "url": "https://www.amazon.com.br/dp/6560950700?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
+    },
+    {
+      "loja": "amazon",
       "nome": "Flash Limp Mop Giratório Fit com Balde 8L MOP5010 Cinza",
       "de": 139.88,
       "por": 39.59,
       "cupom": "",
       "img": "https://m.media-amazon.com/images/I/71z-3rqPaUL._AC_SL300_.jpg",
       "url": "https://www.amazon.com.br/dp/B07NQ9PFKN?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
+    },
+    {
+      "loja": "amazon",
+      "nome": "Em Busca de Nós Mesmos",
+      "de": 51.9,
+      "por": 18.35,
+      "cupom": "",
+      "img": "https://m.media-amazon.com/images/I/61O9hhAsqWL._AC_SL300_.jpg",
+      "url": "https://www.amazon.com.br/dp/8568014453?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
     },
     {
       "loja": "amazon",
@@ -39,129 +66,75 @@
     },
     {
       "loja": "amazon",
-      "nome": "Porta Sacolas Dispenser Organizador para Sacolas Plásticas e Lixo",
-      "de": 12.9,
-      "por": 4.9,
+      "nome": "Tábua Mágica para Descongelar Carnes e Alimentos",
+      "de": 69.99,
+      "por": 27.85,
       "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/618HgIFTu0L._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/B0H2WKGVX2?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
-    },
-    {
-      "loja": "amazon",
-      "nome": "O amor e outras coisas",
-      "de": 54.9,
-      "por": 22.42,
-      "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/91fVm2He4KL._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/6556090298?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
+      "img": "https://m.media-amazon.com/images/I/71qQCxmhodL._AC_SL300_.jpg",
+      "url": "https://www.amazon.com.br/dp/B082BG2RYW?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
     },
     {
       "loja": "amazon",
       "nome": "Papa Bolinhas Portátil Flash Limp CST0146 Verde Água",
       "de": 44.98,
-      "por": 19.98,
+      "por": 22.0,
       "cupom": "",
       "img": "https://m.media-amazon.com/images/I/51vLknYsCSL._AC_SL300_.jpg",
       "url": "https://www.amazon.com.br/dp/B07NQ8DTKQ?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
     },
     {
       "loja": "amazon",
-      "nome": "Porta-Talheres Mimo Style Ecokitchen Bambu 5 Compartimentos",
-      "de": 89.54,
-      "por": 40.84,
-      "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/51ZGY-MYUjL._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/B07BJK1HCR?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
-    },
-    {
-      "loja": "amazon",
-      "nome": "Kit 15 Potes Herméticos Empilháveis para Mantimentos Tampa Easy Lock",
-      "de": 199.9,
-      "por": 94.89,
-      "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/719A7dP3JlL._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/B0FYHXS8MX?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
-    },
-    {
-      "loja": "amazon",
-      "nome": "Organizador de Temperos Ou Clear Fresh 2,3L Branco",
-      "de": 59.9,
-      "por": 29.0,
-      "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/41xldcgATZL._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/B0CKLSS6KL?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
-    },
-    {
-      "loja": "amazon",
-      "nome": "O Alienista - Machado de Assis (capa especial + marcador)",
-      "de": 29.9,
-      "por": 14.65,
-      "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/71ePCUicIdL._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/6587817572?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
-    },
-    {
-      "loja": "amazon",
-      "nome": "Escorredor Extensível Arthi Eco Design Madeira Teca",
-      "de": 20.01,
-      "por": 9.99,
-      "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/61FhUzKw4mL._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/B076X73RTC?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
-    },
-    {
-      "loja": "amazon",
       "nome": "Espátula para Confeitar Mimo Style Aço Inox 15x12cm com Régua",
       "de": 19.84,
-      "por": 10.27,
+      "por": 9.89,
       "cupom": "",
       "img": "https://m.media-amazon.com/images/I/41d9XmmaU8L._AC_SL300_.jpg",
       "url": "https://www.amazon.com.br/dp/B076JLCYFR?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
     },
     {
       "loja": "amazon",
-      "nome": "O Segredo Final - Dan Brown (Robert Langdon Livro 6)",
-      "de": 79.9,
-      "por": 41.61,
+      "nome": "Um Conto de Natal - Edição de Luxo Capa Dura Ilustrada",
+      "de": 74.9,
+      "por": 37.45,
       "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/619zAI-cZmL._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/6555658398?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
+      "img": "https://m.media-amazon.com/images/I/91Bq9XoepvL._AC_SL300_.jpg",
+      "url": "https://www.amazon.com.br/dp/6559883752?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
     },
     {
       "loja": "amazon",
-      "nome": "Kit 3 Suportes para Esponja e Sabonete em Aço Inox com Gancho Adesivo",
-      "de": 14.9,
-      "por": 7.9,
+      "nome": "Cartas do Papai Noel",
+      "de": 94.9,
+      "por": 63.6,
       "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/71zne1x60qL._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/B0H2WT31LM?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
+      "img": "https://m.media-amazon.com/images/I/81VLph3AxFL._AC_SL300_.jpg",
+      "url": "https://www.amazon.com.br/dp/8595085676?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
     },
     {
       "loja": "amazon",
-      "nome": "Cartas de um Diabo a seu Aprendiz - C. S. Lewis",
-      "de": 69.9,
-      "por": 37.19,
+      "nome": "Bauducco Chocottone Papai Noel Edição Especial em Lata",
+      "de": 84.99,
+      "por": 65.45,
       "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/91w74bA251L._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/857860184X?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
+      "img": "https://m.media-amazon.com/images/I/51MoBVt2dVL._AC_SL300_.jpg",
+      "url": "https://www.amazon.com.br/dp/B0HP253DCY?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
     },
     {
       "loja": "amazon",
-      "nome": "Organizador com Cesto Duplo Ou Clear Fresh 2,2L Natural",
-      "de": 62.9,
-      "por": 35.5,
+      "nome": "Copo Térmico 1,18L Aço Inox com Canudo, Tampa e Alça - Vermelho",
+      "de": 54.99,
+      "por": 45.59,
       "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/41R5U7VJP0L._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/B0CKLTF6KM?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
+      "img": "https://m.media-amazon.com/images/I/51er+I+tj+L._AC_SL300_.jpg",
+      "url": "https://www.amazon.com.br/dp/B0G3PMDJ4X?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
     },
     {
       "loja": "amazon",
-      "nome": "LYOR Bandeja de Bambu Hire Marrom Natural 28cm",
-      "de": 23.9,
-      "por": 14.15,
+      "nome": "Estrela com Luz LED para Topo de Árvore de Natal 25x30cm",
+      "de": 59.0,
+      "por": 49.0,
       "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/61HSWjR-MQL._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/B08X1B72TP?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
+      "img": "https://m.media-amazon.com/images/I/71VHY8PmnML._AC_SL300_.jpg",
+      "url": "https://www.amazon.com.br/dp/B0F8NHQD3C?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
     }
   ]
 }
