@@ -1,9 +1,9 @@
 {
-  "atualizado": "2026-12-03",
+  "atualizado": "2026-12-04",
   "ofertas": [
     {
       "loja": "amazon",
-      "nome": "Mimo Style Grade de Resfriamento de Bolos em Inox 41cm",
+      "nome": "Grade de Resfriamento de Bolos Mimo Style Inox 41cm",
       "de": 51.58,
       "por": 19.5,
       "cupom": "",
@@ -12,16 +12,25 @@
     },
     {
       "loja": "amazon",
-      "nome": "Deusa de Sangue - Livro 1",
-      "de": 40.9,
-      "por": 18.24,
+      "nome": "Smartwatch PEJE G08 GPS AMOLED com Chamadas e 2 Pulseiras",
+      "de": 399.98,
+      "por": 165.3,
       "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/A1UjzYRpw6L._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/8542223195?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
+      "img": "https://m.media-amazon.com/images/I/710a2ZXZYAL._AC_SL300_.jpg",
+      "url": "https://www.amazon.com.br/dp/B0DK9C9YKM?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
     },
     {
       "loja": "amazon",
-      "nome": "Insider Tech Camiseta T-shirt Gola V Feminina",
+      "nome": "Chaleira Elétrica Agratto Inox 1,8L 220V",
+      "de": 108.9,
+      "por": 47.8,
+      "cupom": "",
+      "img": "https://m.media-amazon.com/images/I/51CmxAPMOML._AC_SL300_.jpg",
+      "url": "https://www.amazon.com.br/dp/B075TGQVHT?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
+    },
+    {
+      "loja": "amazon",
+      "nome": "Camiseta Insider Tech T-shirt Gola V Feminina",
       "de": 165.0,
       "por": 79.9,
       "cupom": "",
@@ -30,25 +39,7 @@
     },
     {
       "loja": "amazon",
-      "nome": "Ou Kit Organizador e Secador de Saladas 5,5L Clear Fresh",
-      "de": 124.9,
-      "por": 61.74,
-      "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/61t3ULjCDkL._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/B0DJ3KT5WN?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
-    },
-    {
-      "loja": "amazon",
-      "nome": "Mimo Style Espátula para Confeitar em Inox com Régua 15cm",
-      "de": 19.84,
-      "por": 9.89,
-      "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/41d9XmmaU8L._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/B076JLCYFR?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
-    },
-    {
-      "loja": "amazon",
-      "nome": "Hering Regata Feminina Slim em Ribana Canelada",
+      "nome": "Regata Hering Feminina Slim em Ribana Canelada",
       "de": 69.99,
       "por": 34.9,
       "cupom": "",
@@ -57,16 +48,7 @@
     },
     {
       "loja": "amazon",
-      "nome": "O Clone de Cristo: Atos de Deus",
-      "de": 39.9,
-      "por": 19.9,
-      "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/61PtfNYzr+L._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/8576790920?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
-    },
-    {
-      "loja": "amazon",
-      "nome": "Um Conto de Natal - Edição de Luxo Capa Dura Ilustrada",
+      "nome": "Um conto de Natal - Edição de Luxo Capa Dura Ilustrada",
       "de": 74.9,
       "por": 37.45,
       "cupom": "",
@@ -75,16 +57,7 @@
     },
     {
       "loja": "amazon",
-      "nome": "Hering Camiseta Feminina Slim World Gola U",
-      "de": 69.99,
-      "por": 35.39,
-      "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/81EFARyEmyL._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/B097S4XHBX?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
-    },
-    {
-      "loja": "amazon",
-      "nome": "A Pequena Loja de Venenos - Sucesso do TikTok",
+      "nome": "A pequena loja de venenos - Sucesso do TikTok",
       "de": 64.9,
       "por": 33.31,
       "cupom": "",
@@ -93,7 +66,16 @@
     },
     {
       "loja": "amazon",
-      "nome": "A Mandíbula de Caim - Edição com Páginas Destacáveis",
+      "nome": "Espátula para Confeitar Mimo Style Inox com Régua 15cm",
+      "de": 19.84,
+      "por": 10.27,
+      "cupom": "",
+      "img": "https://m.media-amazon.com/images/I/41d9XmmaU8L._AC_SL300_.jpg",
+      "url": "https://www.amazon.com.br/dp/B076JLCYFR?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
+    },
+    {
+      "loja": "amazon",
+      "nome": "A mandíbula de Caim - Edição com páginas destacáveis",
       "de": 59.9,
       "por": 31.59,
       "cupom": "",
@@ -102,7 +84,16 @@
     },
     {
       "loja": "amazon",
-      "nome": "O Fabricante de Lágrimas - Romance que Inspirou o Filme",
+      "nome": "O livro de Azrael - Vol. 1 Deuses e Monstros",
+      "de": 89.9,
+      "por": 47.42,
+      "cupom": "",
+      "img": "https://m.media-amazon.com/images/I/91hl43KH-QL._AC_SL300_.jpg",
+      "url": "https://www.amazon.com.br/dp/6585086325?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
+    },
+    {
+      "loja": "amazon",
+      "nome": "O fabricante de lágrimas - O romance que inspirou o filme",
       "de": 84.9,
       "por": 45.3,
       "cupom": "",
@@ -111,7 +102,7 @@
     },
     {
       "loja": "amazon",
-      "nome": "Electrolux Conjunto de Bowls Tigelas de Inox com Tampa",
+      "nome": "Conjunto de Bowls Tigelas Inox com Tampa Electrolux",
       "de": 159.9,
       "por": 89.9,
       "cupom": "",
@@ -120,7 +111,7 @@
     },
     {
       "loja": "amazon",
-      "nome": "Multi Kit Teclado e Mouse sem Fio Recarregável TC250",
+      "nome": "Kit Teclado e Mouse Sem Fio Multi TC250 Recarregável",
       "de": 219.9,
       "por": 134.0,
       "cupom": "",
@@ -129,7 +120,7 @@
     },
     {
       "loja": "amazon",
-      "nome": "Puma Top Feminino Nadador em Algodão Fitness",
+      "nome": "Top PUMA Feminino Nadador em Algodão",
       "de": 69.99,
       "por": 42.99,
       "cupom": "",
@@ -138,66 +129,39 @@
     },
     {
       "loja": "amazon",
-      "nome": "Filtro de Linha iCLAMPER Energia 5 Transparente - 5 Tomadas Bivolt",
-      "de": 89.9,
-      "por": 63.11,
-      "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/51SvdybktoL._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/B0D8V3QLDD?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
-    },
-    {
-      "loja": "amazon",
-      "nome": "As Coisas que Você Só Vê Quando Desacelera - Haemin Sunim",
-      "de": 64.9,
-      "por": 46.26,
-      "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/61F6T1at-nL._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/8543105293?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
-    },
-    {
-      "loja": "amazon",
-      "nome": "Logitech Combo Teclado e Mouse sem Fio MK250 Bluetooth",
+      "nome": "Combo Teclado e Mouse Logitech MK250 Bluetooth ABNT2",
       "de": 169.9,
-      "por": 122.31,
+      "por": 114.0,
       "cupom": "",
       "img": "https://m.media-amazon.com/images/I/618iLr2V14L._AC_SL300_.jpg",
       "url": "https://www.amazon.com.br/dp/B0FLFWP47Z?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
     },
     {
       "loja": "amazon",
-      "nome": "Logitech Combo Teclado e Mouse sem Fio MK295 Silencioso",
+      "nome": "O melhor presente de Natal",
+      "de": 26.9,
+      "por": 19.11,
+      "cupom": "",
+      "img": "https://m.media-amazon.com/images/I/71-yaAwG26L._AC_SL300_.jpg",
+      "url": "https://www.amazon.com.br/dp/6585310543?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
+    },
+    {
+      "loja": "amazon",
+      "nome": "Combo Teclado e Mouse Logitech MK295 Silencioso ABNT2",
       "de": 229.9,
-      "por": 166.45,
+      "por": 166.44,
       "cupom": "",
       "img": "https://m.media-amazon.com/images/I/51I7QjLIp3L._AC_SL300_.jpg",
       "url": "https://www.amazon.com.br/dp/B08JD18BD3?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
     },
     {
       "loja": "amazon",
-      "nome": "Bontrager - Tratado de Posicionamento Radiográfico e Anatomia",
-      "de": 814.0,
-      "por": 607.9,
+      "nome": "Calça Legging Lupo Sport Feminina Sem Costura",
+      "de": 172.0,
+      "por": 129.01,
       "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/71-FSPFbsEL._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/8595158886?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
-    },
-    {
-      "loja": "amazon",
-      "nome": "LuvinCo Kit 12 Pendentes de Pelúcia para Árvore de Natal",
-      "de": 78.9,
-      "por": 61.74,
-      "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/61tlKfRvsDL._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/B0FH38DCKD?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
-    },
-    {
-      "loja": "amazon",
-      "nome": "Blackview Smartwatch Militar com GPS e Tela 1.91 Polegadas",
-      "de": 509.15,
-      "por": 409.72,
-      "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/710NOvQLGfL._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/B0H6WX9DX7?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
+      "img": "https://m.media-amazon.com/images/I/51ayR8JpT4L._AC_SL300_.jpg",
+      "url": "https://www.amazon.com.br/dp/B00B4NNLVM?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
     }
   ]
 }
