@@ -1,9 +1,9 @@
 {
-  "atualizado": "2026-12-04",
+  "atualizado": "2026-12-05",
   "ofertas": [
     {
       "loja": "amazon",
-      "nome": "Grade de Resfriamento de Bolos Mimo Style Inox 41cm",
+      "nome": "Grade de Resfriamento Mimo Style em Aço Inox Antiaderente 41 cm",
       "de": 51.58,
       "por": 19.5,
       "cupom": "",
@@ -12,12 +12,12 @@
     },
     {
       "loja": "amazon",
-      "nome": "Camiseta Hering Feminina Slim World Gola U",
-      "de": 69.99,
-      "por": 28.49,
+      "nome": "Chaleira Elétrica Agratto 784 Inox 1,8 L 220 V",
+      "de": 108.9,
+      "por": 47.8,
       "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/7167ALis00L._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/B0CVZ127NQ?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
+      "img": "https://m.media-amazon.com/images/I/51CmxAPMOML._AC_SL300_.jpg",
+      "url": "https://www.amazon.com.br/dp/B075TGQVHT?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
     },
     {
       "loja": "amazon",
@@ -30,70 +30,25 @@
     },
     {
       "loja": "amazon",
-      "nome": "Chaleira Elétrica Agratto Inox 1,8L 220V",
-      "de": 108.9,
-      "por": 47.8,
+      "nome": "Deusa de Sangue - Livro 1",
+      "de": 40.9,
+      "por": 18.24,
       "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/51CmxAPMOML._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/B075TGQVHT?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
-    },
-    {
-      "loja": "amazon",
-      "nome": "Hannibal: A Origem do Mal - Thomas Harris (DarkSide)",
-      "de": 99.9,
-      "por": 44.95,
-      "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/81LqArD7l4L._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/6555984570?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
-    },
-    {
-      "loja": "amazon",
-      "nome": "As estrelas sempre brilham acima das nuvens escuras",
-      "de": 64.9,
-      "por": 30.77,
-      "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/81R+oTGHiYL._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/6559883264?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
-    },
-    {
-      "loja": "amazon",
-      "nome": "Carmilla: A Vampira de Karnstein + O Vampiro - Capa Dura",
-      "de": 49.9,
-      "por": 24.16,
-      "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/614j-lJ6BnL._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/6555791047?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
-    },
-    {
-      "loja": "amazon",
-      "nome": "Fone Bluetooth soundcore P30i da Anker com ANC",
-      "de": 369.0,
-      "por": 179.55,
-      "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/518zpITOCHL._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/B0CRTR3PMF?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
+      "img": "https://m.media-amazon.com/images/I/A1UjzYRpw6L._AC_SL300_.jpg",
+      "url": "https://www.amazon.com.br/dp/8542223195?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
     },
     {
       "loja": "amazon",
       "nome": "Um Conto de Natal - Edição de Luxo Capa Dura Ilustrada",
       "de": 74.9,
-      "por": 37.45,
+      "por": 36.99,
       "cupom": "",
       "img": "https://m.media-amazon.com/images/I/91Bq9XoepvL._AC_SL300_.jpg",
       "url": "https://www.amazon.com.br/dp/6559883752?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
     },
     {
       "loja": "amazon",
-      "nome": "Batedor de Ovos e Massas Fouet Mimo Style Inox",
-      "de": 16.38,
-      "por": 8.2,
-      "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/41XmDIia2lL._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/B076JKY14L?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
-    },
-    {
-      "loja": "amazon",
-      "nome": "A pequena loja de venenos - Sucesso do TikTok",
+      "nome": "A Pequena Loja de Venenos - Sucesso do TikTok",
       "de": 64.9,
       "por": 33.31,
       "cupom": "",
@@ -102,7 +57,7 @@
     },
     {
       "loja": "amazon",
-      "nome": "A mandíbula de Caim - Edição com páginas destacáveis",
+      "nome": "A Mandíbula de Caim - Edição com Páginas Destacáveis",
       "de": 59.9,
       "por": 31.59,
       "cupom": "",
@@ -111,7 +66,16 @@
     },
     {
       "loja": "amazon",
-      "nome": "Conjunto de Bowls Tigelas Inox com Tampa Electrolux",
+      "nome": "Tempestade de Ônix - Série O Empyriano, Livro 3",
+      "de": 109.9,
+      "por": 60.32,
+      "cupom": "",
+      "img": "https://m.media-amazon.com/images/I/91915km0UdL._AC_SL300_.jpg",
+      "url": "https://www.amazon.com.br/dp/8542229177?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
+    },
+    {
+      "loja": "amazon",
+      "nome": "Conjunto de Bowls Tigelas de Inox com Tampa Electrolux",
       "de": 159.9,
       "por": 89.9,
       "cupom": "",
@@ -120,16 +84,16 @@
     },
     {
       "loja": "amazon",
-      "nome": "Tempestade de Ônix - Série O Empyriano, Livro 3",
-      "de": 109.9,
-      "por": 66.47,
+      "nome": "Kit Teclado e Mouse Sem Fio Multi TC250 Recarregável",
+      "de": 219.9,
+      "por": 134.0,
       "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/91915km0UdL._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/8542229177?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
+      "img": "https://m.media-amazon.com/images/I/51h0Ty5aA4L._AC_SL300_.jpg",
+      "url": "https://www.amazon.com.br/dp/B08KQDKZ75?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
     },
     {
       "loja": "amazon",
-      "nome": "Top PUMA Feminino Nadador em Algodão",
+      "nome": "Top Feminino PUMA Nadador em Algodão para Academia",
       "de": 69.99,
       "por": 42.99,
       "cupom": "",
@@ -138,21 +102,48 @@
     },
     {
       "loja": "amazon",
-      "nome": "Smartwatch AURAFIT GPS AMOLED com Chamadas Bluetooth",
-      "de": 400.0,
-      "por": 274.55,
+      "nome": "Combo Teclado e Mouse Sem Fio Logitech MK250 Bluetooth",
+      "de": 169.9,
+      "por": 122.31,
       "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/71ioiWNRazL._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/B0FQM3RV6P?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
+      "img": "https://m.media-amazon.com/images/I/618iLr2V14L._AC_SL300_.jpg",
+      "url": "https://www.amazon.com.br/dp/B0FLFWP47Z?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
     },
     {
       "loja": "amazon",
-      "nome": "O melhor presente de Natal",
-      "de": 26.9,
-      "por": 19.11,
+      "nome": "Combo Teclado e Mouse Sem Fio Logitech MK295 Silencioso",
+      "de": 229.9,
+      "por": 166.45,
       "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/71-yaAwG26L._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/6585310543?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
+      "img": "https://m.media-amazon.com/images/I/51I7QjLIp3L._AC_SL300_.jpg",
+      "url": "https://www.amazon.com.br/dp/B08JD18BD3?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
+    },
+    {
+      "loja": "amazon",
+      "nome": "Kit 101 Enfeites Bolas de Natal BEMMY Vermelhas",
+      "de": 109.0,
+      "por": 80.0,
+      "cupom": "",
+      "img": "https://m.media-amazon.com/images/I/81B-LjKIinL._AC_SL300_.jpg",
+      "url": "https://www.amazon.com.br/dp/B0F88B2XPX?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
+    },
+    {
+      "loja": "amazon",
+      "nome": "Calça Legging Lupo Sport Feminina Sem Costura",
+      "de": 172.0,
+      "por": 128.06,
+      "cupom": "",
+      "img": "https://m.media-amazon.com/images/I/51ayR8JpT4L._AC_SL300_.jpg",
+      "url": "https://www.amazon.com.br/dp/B00B4NNLVM?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
+    },
+    {
+      "loja": "amazon",
+      "nome": "Smartwatch Bettdow com Alexa, IP68 e 100+ Modos Esportivos",
+      "de": 186.0,
+      "por": 141.55,
+      "cupom": "",
+      "img": "https://m.media-amazon.com/images/I/61jq8y1sVZL._AC_SL300_.jpg",
+      "url": "https://www.amazon.com.br/dp/B0DNHGQHMY?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
     }
   ]
 }
