@@ -1,18 +1,45 @@
 {
-  "atualizado": "2026-12-05",
+  "atualizado": "2026-12-08",
   "ofertas": [
     {
       "loja": "amazon",
-      "nome": "Grade de Resfriamento Mimo Style em Aço Inox Antiaderente 41 cm",
+      "nome": "A Cirurgiã - Thriller Psicológico",
+      "de": 49.9,
+      "por": 17.85,
+      "cupom": "",
+      "img": "https://m.media-amazon.com/images/I/71LBtlVGqHL._AC_SL300_.jpg",
+      "url": "https://www.amazon.com.br/dp/6559574601?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
+    },
+    {
+      "loja": "amazon",
+      "nome": "Mimo Style Grade de Resfriamento Aço Inox Antiaderente 41cm",
       "de": 51.58,
-      "por": 19.5,
+      "por": 19.4,
       "cupom": "",
       "img": "https://m.media-amazon.com/images/I/61Z4-LfyKjL._AC_SL300_.jpg",
       "url": "https://www.amazon.com.br/dp/B08T6Q3KF4?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
     },
     {
       "loja": "amazon",
-      "nome": "Chaleira Elétrica Agratto 784 Inox 1,8 L 220 V",
+      "nome": "Um Conto de Natal - Edição de Luxo Capa Dura Ilustrada",
+      "de": 74.9,
+      "por": 29.1,
+      "cupom": "",
+      "img": "https://m.media-amazon.com/images/I/91Bq9XoepvL._AC_SL300_.jpg",
+      "url": "https://www.amazon.com.br/dp/6559883752?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
+    },
+    {
+      "loja": "amazon",
+      "nome": "Mimo Style Espátula para Confeitar Aço Inox 15cm com Régua",
+      "de": 19.84,
+      "por": 8.26,
+      "cupom": "",
+      "img": "https://m.media-amazon.com/images/I/41d9XmmaU8L._AC_SL300_.jpg",
+      "url": "https://www.amazon.com.br/dp/B076JLCYFR?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
+    },
+    {
+      "loja": "amazon",
+      "nome": "Agratto Chaleira Elétrica Inox 1,8L 220V",
       "de": 108.9,
       "por": 47.8,
       "cupom": "",
@@ -21,30 +48,12 @@
     },
     {
       "loja": "amazon",
-      "nome": "Moedor Manual de Pimenta e Sal Mimo Style em Madeira",
-      "de": 47.62,
-      "por": 20.9,
+      "nome": "Um Toque de Escuridão - Vol. 1",
+      "de": 64.9,
+      "por": 30.54,
       "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/41-lUVWIjqL._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/B07CB11S5W?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
-    },
-    {
-      "loja": "amazon",
-      "nome": "Deusa de Sangue - Livro 1",
-      "de": 40.9,
-      "por": 18.24,
-      "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/A1UjzYRpw6L._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/8542223195?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
-    },
-    {
-      "loja": "amazon",
-      "nome": "Um Conto de Natal - Edição de Luxo Capa Dura Ilustrada",
-      "de": 74.9,
-      "por": 36.99,
-      "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/91Bq9XoepvL._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/6559883752?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
+      "img": "https://m.media-amazon.com/images/I/81K+VFj4TsL._AC_SL300_.jpg",
+      "url": "https://www.amazon.com.br/dp/6583127075?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
     },
     {
       "loja": "amazon",
@@ -57,25 +66,25 @@
     },
     {
       "loja": "amazon",
-      "nome": "A Mandíbula de Caim - Edição com Páginas Destacáveis",
-      "de": 59.9,
-      "por": 31.59,
+      "nome": "A Guardiã de Pedras - Capa Dura com Pintura Trilateral",
+      "de": 89.9,
+      "por": 46.89,
       "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/81T6Suzjj8L._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/6555604425?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
+      "img": "https://m.media-amazon.com/images/I/817lSIn7RqL._AC_SL300_.jpg",
+      "url": "https://www.amazon.com.br/dp/6552174020?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
     },
     {
       "loja": "amazon",
-      "nome": "Tempestade de Ônix - Série O Empyriano, Livro 3",
-      "de": 109.9,
-      "por": 60.32,
+      "nome": "LEGO Troféu Oficial da Copa do Mundo FIFA",
+      "de": 1699.99,
+      "por": 898.9,
       "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/91915km0UdL._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/8542229177?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
+      "img": "https://m.media-amazon.com/images/I/81JUw+JvtPL._AC_SL300_.jpg",
+      "url": "https://www.amazon.com.br/dp/B0FMYYGFQF?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
     },
     {
       "loja": "amazon",
-      "nome": "Conjunto de Bowls Tigelas de Inox com Tampa Electrolux",
+      "nome": "Electrolux Conjunto de Bowls Tigelas Inox com Tampa",
       "de": 159.9,
       "por": 89.9,
       "cupom": "",
@@ -84,7 +93,7 @@
     },
     {
       "loja": "amazon",
-      "nome": "Kit Teclado e Mouse Sem Fio Multi TC250 Recarregável",
+      "nome": "Multi Kit Teclado e Mouse Sem Fio Recarregável TC250",
       "de": 219.9,
       "por": 134.0,
       "cupom": "",
@@ -93,16 +102,34 @@
     },
     {
       "loja": "amazon",
-      "nome": "Top Feminino PUMA Nadador em Algodão para Academia",
-      "de": 69.99,
-      "por": 42.99,
+      "nome": "LEGO Icons 10329 Plantas em Miniatura 758 Peças",
+      "de": 479.99,
+      "por": 301.33,
       "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/71evvbi4oZL._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/B0CKNPSP6T?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
+      "img": "https://m.media-amazon.com/images/I/81SEw3QMkkL._AC_SL300_.jpg",
+      "url": "https://www.amazon.com.br/dp/B0CDCL6Y5T?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
     },
     {
       "loja": "amazon",
-      "nome": "Combo Teclado e Mouse Sem Fio Logitech MK250 Bluetooth",
+      "nome": "AURAFIT Smartwatch AMOLED GPS 5ATM com Chamadas Bluetooth",
+      "de": 400.0,
+      "por": 260.82,
+      "cupom": "",
+      "img": "https://m.media-amazon.com/images/I/71ioiWNRazL._AC_SL300_.jpg",
+      "url": "https://www.amazon.com.br/dp/B0FQM3RV6P?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
+    },
+    {
+      "loja": "amazon",
+      "nome": "Lupo Calça Legging Sport Feminina Sem Costura",
+      "de": 172.0,
+      "por": 118.65,
+      "cupom": "",
+      "img": "https://m.media-amazon.com/images/I/51ayR8JpT4L._AC_SL300_.jpg",
+      "url": "https://www.amazon.com.br/dp/B00B4NNLVM?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
+    },
+    {
+      "loja": "amazon",
+      "nome": "Logitech MK250 Combo Teclado e Mouse Sem Fio Bluetooth",
       "de": 169.9,
       "por": 122.31,
       "cupom": "",
@@ -111,39 +138,21 @@
     },
     {
       "loja": "amazon",
-      "nome": "Combo Teclado e Mouse Sem Fio Logitech MK295 Silencioso",
-      "de": 229.9,
-      "por": 166.45,
-      "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/51I7QjLIp3L._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/B08JD18BD3?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
-    },
-    {
-      "loja": "amazon",
-      "nome": "Kit 101 Enfeites Bolas de Natal BEMMY Vermelhas",
-      "de": 109.0,
-      "por": 80.0,
-      "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/81B-LjKIinL._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/B0F88B2XPX?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
-    },
-    {
-      "loja": "amazon",
-      "nome": "Calça Legging Lupo Sport Feminina Sem Costura",
-      "de": 172.0,
-      "por": 128.06,
-      "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/51ayR8JpT4L._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/B00B4NNLVM?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
-    },
-    {
-      "loja": "amazon",
-      "nome": "Smartwatch Bettdow com Alexa, IP68 e 100+ Modos Esportivos",
+      "nome": "Bettdow Smartwatch com Alexa Tela Tátil IP68 (Roxo)",
       "de": 186.0,
       "por": 141.55,
       "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/61jq8y1sVZL._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/B0DNHGQHMY?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
+      "img": "https://m.media-amazon.com/images/I/61EkQDXxz+L._AC_SL300_.jpg",
+      "url": "https://www.amazon.com.br/dp/B0FLDWJSYH?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
+    },
+    {
+      "loja": "amazon",
+      "nome": "BEMMY Kit 101 Enfeites Bolas de Natal Decoração de Árvore",
+      "de": 109.0,
+      "por": 84.55,
+      "cupom": "",
+      "img": "https://m.media-amazon.com/images/I/71aOPaneS2L._AC_SL300_.jpg",
+      "url": "https://www.amazon.com.br/dp/B0F889BP7V?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
     }
   ]
 }
