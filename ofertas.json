@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-08",
+  "atualizado": "2026-12-09",
   "ofertas": [
     {
       "loja": "amazon",
@@ -21,6 +21,15 @@
     },
     {
       "loja": "amazon",
+      "nome": "Não Confie em Ninguém",
+      "de": 74.9,
+      "por": 27.0,
+      "cupom": "",
+      "img": "https://m.media-amazon.com/images/I/71zjlOS6ILL._AC_SL300_.jpg",
+      "url": "https://www.amazon.com.br/dp/8595810435?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
+    },
+    {
+      "loja": "amazon",
       "nome": "Grade de Resfriamento Mimo Style Aço Inox Antiaderente 41cm",
       "de": 51.58,
       "por": 19.4,
@@ -39,21 +48,12 @@
     },
     {
       "loja": "amazon",
-      "nome": "Coven - Romantasy Sucesso no TikTok",
-      "de": 64.9,
-      "por": 26.36,
+      "nome": "Moedor Manual de Pimenta e Sal Mimo Style em Madeira",
+      "de": 47.62,
+      "por": 20.0,
       "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/61+c4UVASvL._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/6559574598?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
-    },
-    {
-      "loja": "amazon",
-      "nome": "Espátula para Confeitar Mimo Style Aço Inox 15x12cm com Régua",
-      "de": 19.84,
-      "por": 8.26,
-      "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/41d9XmmaU8L._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/B076JLCYFR?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
+      "img": "https://m.media-amazon.com/images/I/41-lUVWIjqL._AC_SL300_.jpg",
+      "url": "https://www.amazon.com.br/dp/B07CB11S5W?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
     },
     {
       "loja": "amazon",
@@ -66,6 +66,15 @@
     },
     {
       "loja": "amazon",
+      "nome": "Espátula para Confeitar Mimo Style Aço Inox 15cm com Régua",
+      "de": 19.84,
+      "por": 9.0,
+      "cupom": "",
+      "img": "https://m.media-amazon.com/images/I/41d9XmmaU8L._AC_SL300_.jpg",
+      "url": "https://www.amazon.com.br/dp/B076JLCYFR?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
+    },
+    {
+      "loja": "amazon",
       "nome": "Um Toque de Escuridão - Livro 1",
       "de": 64.9,
       "por": 30.54,
@@ -75,30 +84,12 @@
     },
     {
       "loja": "amazon",
-      "nome": "Camiseta Insider Tech T-shirt Gola V Feminina",
-      "de": 165.0,
-      "por": 79.9,
-      "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/51SRTs5EG2L._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/B0BHKKKLLW?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
-    },
-    {
-      "loja": "amazon",
       "nome": "LEGO Troféu Oficial da Copa do Mundo FIFA",
       "de": 1699.99,
       "por": 898.9,
       "cupom": "",
       "img": "https://m.media-amazon.com/images/I/81JUw+JvtPL._AC_SL300_.jpg",
       "url": "https://www.amazon.com.br/dp/B0FMYYGFQF?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
-    },
-    {
-      "loja": "amazon",
-      "nome": "Conjunto de Bowls Electrolux Inox com Tampa",
-      "de": 159.9,
-      "por": 89.9,
-      "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/51hUmO15FhL._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/B0C2ZNDWK6?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
     },
     {
       "loja": "amazon",
@@ -129,45 +120,18 @@
     },
     {
       "loja": "amazon",
-      "nome": "Um Natal Quentinho - Livro de Colorir Coco Wyo",
-      "de": 54.9,
-      "por": 35.14,
-      "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/917pzlemtOL._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/6583175142?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
-    },
-    {
-      "loja": "amazon",
-      "nome": "Smartwatch AURAFIT AMOLED GPS 5ATM com 2 Pulseiras",
-      "de": 400.0,
-      "por": 260.82,
-      "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/71ioiWNRazL._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/B0FQM3RV6P?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
-    },
-    {
-      "loja": "amazon",
-      "nome": "Kit 101 Enfeites Bolas de Natal BEMMY Vermelho",
+      "nome": "Kit 101 Enfeites Bolas de Natal BEMMY Ouro",
       "de": 109.0,
       "por": 75.0,
       "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/81B-LjKIinL._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/B0F88B2XPX?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
+      "img": "https://m.media-amazon.com/images/I/71RIsThKypL._AC_SL300_.jpg",
+      "url": "https://www.amazon.com.br/dp/B0F889P8Z9?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
     },
     {
       "loja": "amazon",
-      "nome": "Insider The Perfect Top Feminino",
-      "de": 139.0,
-      "por": 99.9,
-      "cupom": "",
-      "img": "https://m.media-amazon.com/images/I/51WVfrDcqYL._AC_SL300_.jpg",
-      "url": "https://www.amazon.com.br/dp/B0DZ34WXST?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
-    },
-    {
-      "loja": "amazon",
-      "nome": "Combo Teclado e Mouse Sem Fio Logitech MK250 Bluetooth",
+      "nome": "Combo Teclado e Mouse Sem Fio Logitech MK250 Bluetooth ABNT2",
       "de": 169.9,
-      "por": 122.31,
+      "por": 123.22,
       "cupom": "",
       "img": "https://m.media-amazon.com/images/I/618iLr2V14L._AC_SL300_.jpg",
       "url": "https://www.amazon.com.br/dp/B0FLFWP47Z?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
@@ -180,6 +144,15 @@
       "cupom": "",
       "img": "https://m.media-amazon.com/images/I/61EkQDXxz+L._AC_SL300_.jpg",
       "url": "https://www.amazon.com.br/dp/B0FLDWJSYH?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
+    },
+    {
+      "loja": "amazon",
+      "nome": "Smartwatch Bettdow GPS FB041 Tela 1,85 Pol. com Alexa 3ATM",
+      "de": 239.0,
+      "por": 186.8,
+      "cupom": "",
+      "img": "https://m.media-amazon.com/images/I/61egtBrdilL._AC_SL300_.jpg",
+      "url": "https://www.amazon.com.br/dp/B0GQZ8PSHH?tag=acheiofertas0a-20&linkCode=ogi&th=1&psc=1"
     }
   ]
 }
